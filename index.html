@@ -1,0 +1,566 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width,initial-scale=1" />
+  <title>KYAMCH Hospital</title>
+
+  <!-- Bootstrap 5 -->
+  <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/css/bootstrap.min.css" rel="stylesheet">
+  <!-- Icons -->
+  <link href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.11.3/font/bootstrap-icons.css" rel="stylesheet">
+
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+
+  <!-- Top Info Bar -->
+  <div class="topbar py-2 d-none d-lg-block">
+    <div class="container d-flex justify-content-between align-items-center">
+      <div class="d-flex gap-4 small">
+        <span><i class="bi bi-telephone"></i> +880 1XXXXXXXXX</span>
+        <span><i class="bi bi-envelope"></i> support@hospital.com</span>
+        <span><i class="bi bi-geo-alt"></i> Enayetpur, Sirajganj</span>
+      </div>
+      <div class="d-flex gap-3 small">
+        <a class="topbar-link" href="#"><i class="bi bi-facebook"></i></a>
+        <a class="topbar-link" href="#"><i class="bi bi-youtube"></i></a>
+        <a class="topbar-link" href="#"><i class="bi bi-instagram"></i></a>
+      </div>
+    </div>
+  </div>
+
+  <!-- Navbar -->
+  <nav class="navbar navbar-expand-lg sticky-top navbar-glass">
+    <div class="container">
+      <a class="navbar-brand d-flex align-items-center gap-2" href="#">
+        <span class="brand-badge">H</span>
+        <span class="fw-bold">KYAMCH Hospital</span>
+      </a>
+
+      <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#nav">
+        <span class="navbar-toggler-icon"></span>
+      </button>
+
+      <div class="collapse navbar-collapse" id="nav">
+        <ul class="navbar-nav ms-auto mb-2 mb-lg-0 gap-lg-2">
+          <li class="nav-item"><a class="nav-link active" href="#home">Home</a></li>
+          <li class="nav-item"><a class="nav-link" href="#services">Services</a></li>
+          <li class="nav-item"><a class="nav-link" href="#doctors">Doctors</a></li>
+          <li class="nav-item"><a class="nav-link" href="#appointment">Appointment</a></li>
+          <li class="nav-item"><a class="nav-link" href="#faq">FAQ</a></li>
+        </ul>
+
+        <div class="d-flex gap-2 ms-lg-3">
+          <a class="btn btn-soft" href="#appointment"><i class="bi bi-calendar2-check"></i> Book</a>
+          <a class="btn btn-primary btn-pill" href="#"><i class="bi bi-box-arrow-in-right"></i> Login</a>
+        </div>
+      </div>
+    </div>
+  </nav>
+
+  <!-- Hero -->
+  <header id="home" class="hero-section">
+    <div class="container">
+      <div class="row align-items-center g-4">
+        <div class="col-lg-7">
+          <div class="badge-soft mb-3">
+            <i class="bi bi-shield-check"></i> Trusted Care • 24/7 Emergency • Online Appointment
+          </div>
+
+          <h1 class="display-5 fw-bold hero-title">
+            KYAMCH <span class="text-gradient">Hospital</span> Experience
+            <br class="d-none d-md-block" />
+            with Fast Appointment & Better Care
+          </h1>
+
+          <p class="lead text-muted mt-3">
+            "Humanitarian services", "Healthcare at the doorstep of the people"
+          </p>
+
+          <div class="d-flex flex-wrap gap-2 mt-4">
+            <a href="#appointment" class="btn btn-primary btn-lg btn-pill">
+              <i class="bi bi-calendar2-plus"></i> Book Appointment
+            </a>
+            <a href="#services" class="btn btn-outline-primary btn-lg btn-pill">
+              <i class="bi bi-grid"></i> View Services
+            </a>
+          </div>
+
+          <div class="hero-stats mt-4">
+            <div class="stat-card">
+              <div class="stat-icon"><i class="bi bi-activity"></i></div>
+              <div>
+                <div class="stat-number">120+</div>
+                <div class="stat-label">Doctors</div>
+              </div>
+            </div>
+            <div class="stat-card">
+              <div class="stat-icon"><i class="bi bi-hospital"></i></div>
+              <div>
+                <div class="stat-number">35+</div>
+                <div class="stat-label">Departments</div>
+              </div>
+            </div>
+            <div class="stat-card">
+              <div class="stat-icon"><i class="bi bi-people"></i></div>
+              <div>
+                <div class="stat-number">50k+</div>
+                <div class="stat-label">Patients</div>
+              </div>
+            </div>
+          </div>
+        </div>
+
+        <!-- Right card -->
+        <div class="col-lg-5">
+          <div class="hero-card">
+            <div class="d-flex align-items-center justify-content-between mb-3">
+              <div>
+                <h5 class="mb-0 fw-bold">Quick Appointment</h5>
+                <small class="text-muted">Fill & submit</small>
+              </div>
+              <div class="pill-mini"><i class="bi bi-lightning-charge"></i> Fast</div>
+            </div>
+
+            <form>
+              <div class="row g-2">
+                <div class="col-12">
+                  <label class="form-label small">Full Name</label>
+                  <input class="form-control form-control-lg" placeholder="e.g., Mehedi Hasan" />
+                </div>
+                <div class="col-12">
+                  <label class="form-label small">Department</label>
+                  <select class="form-select form-select-lg">
+                    <option>Medicine</option>
+                    <option>Cardiology</option>
+                    <option>ENT</option>
+                    <option>Orthopedics</option>
+                  </select>
+                </div>
+                <div class="col-12">
+                  <label class="form-label small">Doctor</label>
+                  <select class="form-select form-select-lg">
+                    <option>Dr. Rahman (Medicine)</option>
+                    <option>Dr. Karim (Cardiology)</option>
+                    <option>Dr. Hasan (ENT)</option>
+                  </select>
+                </div>
+                <div class="col-md-6">
+                  <label class="form-label small">Date</label>
+                  <input type="date" class="form-control form-control-lg" />
+                </div>
+                <div class="col-md-6">
+                  <label class="form-label small">Time</label>
+                  <input type="time" class="form-control form-control-lg" />
+                </div>
+                <div class="col-12 mt-2">
+                  <button type="button" class="btn btn-primary btn-lg w-100 btn-pill">
+                    <i class="bi bi-check2-circle"></i> Submit Request
+                  </button>
+                  <p class="small text-muted mt-2 mb-0">
+                    *This is UI only. You can connect this to PHP later.
+                  </p>
+                </div>
+              </div>
+            </form>
+
+            <div class="hero-card-footer mt-3">
+              <div class="d-flex gap-3 align-items-center">
+                <div class="avatar-stack">
+                  <span class="avatar"></span><span class="avatar"></span><span class="avatar"></span>
+                </div>
+                <div>
+                  <div class="fw-semibold">Rated 4.8/5</div>
+                  <small class="text-muted">by 8,000+ patients</small>
+                </div>
+              </div>
+              <div class="chip"><i class="bi bi-award"></i> ISO Certified</div>
+            </div>
+
+          </div>
+        </div>
+      </div>
+    </div>
+  </header>
+
+  <!-- Services -->
+  <section id="services" class="section-pad">
+    <div class="container">
+      <div class="section-head">
+        <div>
+          <h2 class="fw-bold mb-1">Our Services</h2>
+          <p class="text-muted mb-0">Colorful cards + clean spacing for strong UI.</p>
+        </div>
+        <a class="btn btn-soft btn-pill" href="#appointment"><i class="bi bi-calendar2"></i> Book Now</a>
+      </div>
+
+      <div class="row g-3 mt-2">
+        <div class="col-md-6 col-lg-3">
+          <div class="service-card grad-1">
+            <div class="service-icon"><i class="bi bi-heart-pulse"></i></div>
+            <h5 class="fw-bold mt-3">Cardiology</h5>
+            <p class="mb-0">Heart checkup, ECG, echo, and specialist consult.</p>
+          </div>
+        </div>
+        <div class="col-md-6 col-lg-3">
+          <div class="service-card grad-2">
+            <div class="service-icon"><i class="bi bi-lungs"></i></div>
+            <h5 class="fw-bold mt-3">Pulmonology</h5>
+            <p class="mb-0">Respiratory care, asthma, COPD treatment.</p>
+          </div>
+        </div>
+        <div class="col-md-6 col-lg-3">
+          <div class="service-card grad-3">
+            <div class="service-icon"><i class="bi bi-bandaid"></i></div>
+            <h5 class="fw-bold mt-3">Emergency</h5>
+            <p class="mb-0">24/7 emergency services with fast response team.</p>
+          </div>
+        </div>
+        <div class="col-md-6 col-lg-3">
+          <div class="service-card grad-4">
+            <div class="service-icon"><i class="bi bi-capsule"></i></div>
+            <h5 class="fw-bold mt-3">Pharmacy</h5>
+            <p class="mb-0">Genuine medicine, quick billing, and support.</p>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Doctors -->
+  <section id="doctors" class="section-pad section-soft">
+    <div class="container">
+      <div class="section-head">
+        <div>
+          <h2 class="fw-bold mb-1">Meet Our Doctors</h2>
+          <p class="text-muted mb-0">Clean doctor cards — you can add real photos later.</p>
+        </div>
+        <div class="d-flex gap-2">
+          <span class="chip"><i class="bi bi-patch-check"></i> Verified</span>
+          <span class="chip"><i class="bi bi-clock"></i> 24/7 Support</span>
+        </div>
+      </div>
+
+      <div class="row g-3 mt-2">
+        <div class="col-md-6 col-lg-3">
+          <div class="doctor-card">
+            <div class="doctor-photo photo-1"></div>
+            <div class="p-3">
+              <h5 class="fw-bold mb-1">Dr. Rahman</h5>
+              <p class="text-muted mb-2">General Physician</p>
+              <div class="d-flex justify-content-between align-items-center">
+                <span class="badge text-bg-light">Fee: ৳500</span>
+                <a class="btn btn-sm btn-soft btn-pill" href="#appointment">Book</a>
+              </div>
+            </div>
+          </div>
+        </div>
+
+        <div class="col-md-6 col-lg-3">
+          <div class="doctor-card">
+            <div class="doctor-photo photo-2"></div>
+            <div class="p-3">
+              <h5 class="fw-bold mb-1">Dr. Karim</h5>
+              <p class="text-muted mb-2">Heart Specialist</p>
+              <div class="d-flex justify-content-between align-items-center">
+                <span class="badge text-bg-light">Fee: ৳800</span>
+                <a class="btn btn-sm btn-soft btn-pill" href="#appointment">Book</a>
+              </div>
+            </div>
+          </div>
+        </div>
+
+        <div class="col-md-6 col-lg-3">
+          <div class="doctor-card">
+            <div class="doctor-photo photo-3"></div>
+            <div class="p-3">
+              <h5 class="fw-bold mb-1">Dr. Hasan</h5>
+              <p class="text-muted mb-2">ENT Specialist</p>
+              <div class="d-flex justify-content-between align-items-center">
+                <span class="badge text-bg-light">Fee: ৳600</span>
+                <a class="btn btn-sm btn-soft btn-pill" href="#appointment">Book</a>
+              </div>
+            </div>
+          </div>
+        </div>
+
+        <div class="col-md-6 col-lg-3">
+          <div class="doctor-card">
+            <div class="doctor-photo photo-4"></div>
+            <div class="p-3">
+              <h5 class="fw-bold mb-1">Dr. Nabila</h5>
+              <p class="text-muted mb-2">Orthopedics</p>
+              <div class="d-flex justify-content-between align-items-center">
+                <span class="badge text-bg-light">Fee: ৳700</span>
+                <a class="btn btn-sm btn-soft btn-pill" href="#appointment">Book</a>
+              </div>
+            </div>
+          </div>
+        </div>
+
+      </div>
+    </div>
+  </section>
+
+  <!-- Appointment -->
+  <section id="appointment" class="section-pad">
+    <div class="container">
+      <div class="row g-4 align-items-center">
+        <div class="col-lg-6">
+          <div class="glass-panel p-4 p-lg-5">
+            <h2 class="fw-bold mb-2">Book an Appointment</h2>
+            <p class="text-muted mb-4">
+              This section is designed to connect with your PHP backend later.
+              For now, it’s a strong UI module.
+            </p>
+
+            <div class="row g-3">
+              <div class="col-md-6">
+                <label class="form-label">Full Name</label>
+                <input class="form-control form-control-lg" placeholder="Your name" />
+              </div>
+              <div class="col-md-6">
+                <label class="form-label">Phone</label>
+                <input class="form-control form-control-lg" placeholder="+880..." />
+              </div>
+              <div class="col-md-6">
+                <label class="form-label">Department</label>
+                <select class="form-select form-select-lg">
+                  <option>Medicine</option>
+                  <option>Cardiology</option>
+                  <option>ENT</option>
+                  <option>Orthopedics</option>
+                </select>
+              </div>
+              <div class="col-md-6">
+                <label class="form-label">Doctor</label>
+                <select class="form-select form-select-lg">
+                  <option>Dr. Rahman</option>
+                  <option>Dr. Karim</option>
+                  <option>Dr. Hasan</option>
+                </select>
+              </div>
+              <div class="col-md-6">
+                <label class="form-label">Date</label>
+                <input type="date" class="form-control form-control-lg" />
+              </div>
+              <div class="col-md-6">
+                <label class="form-label">Time</label>
+                <input type="time" class="form-control form-control-lg" />
+              </div>
+              <div class="col-12">
+                <label class="form-label">Symptoms / Notes</label>
+                <textarea class="form-control" rows="3" placeholder="Write short notes..."></textarea>
+              </div>
+              <div class="col-12">
+                <button class="btn btn-primary btn-lg btn-pill w-100" type="button">
+                  <i class="bi bi-send"></i> Submit Appointment
+                </button>
+              </div>
+              <div class="col-12">
+                <div class="mini-alert">
+                  <i class="bi bi-info-circle"></i>
+                  You can connect this form to <b>book.php</b> later.
+                </div>
+              </div>
+            </div>
+
+          </div>
+        </div>
+
+        <div class="col-lg-6">
+          <div class="cta-panel p-4 p-lg-5">
+            <h3 class="fw-bold">Emergency Hotline</h3>
+            <p class="mb-4">24/7 ambulance & emergency support.</p>
+            <div class="d-flex gap-2 flex-wrap">
+              <a class="btn btn-light btn-lg btn-pill" href="#"><i class="bi bi-telephone"></i> +880 1XXXXXXXXX</a>
+              <a class="btn btn-outline-light btn-lg btn-pill" href="#"><i class="bi bi-chat-dots"></i> Live Chat</a>
+            </div>
+
+            <div class="row g-3 mt-3">
+              <div class="col-md-6">
+                <div class="info-card">
+                  <div class="info-icon"><i class="bi bi-shield-plus"></i></div>
+                  <div>
+                    <div class="fw-bold">Safe Treatment</div>
+                    <small>Certified and monitored.</small>
+                  </div>
+                </div>
+              </div>
+              <div class="col-md-6">
+                <div class="info-card">
+                  <div class="info-icon"><i class="bi bi-clipboard2-pulse"></i></div>
+                  <div>
+                    <div class="fw-bold">Digital Reports</div>
+                    <small>Easy access anytime.</small>
+                  </div>
+                </div>
+              </div>
+              <div class="col-md-12">
+                <div class="info-card">
+                  <div class="info-icon"><i class="bi bi-calendar2-week"></i></div>
+                  <div>
+                    <div class="fw-bold">Flexible Schedule</div>
+                    <small>Choose convenient slots.</small>
+                  </div>
+                </div>
+              </div>
+            </div>
+
+          </div>
+        </div>
+
+      </div>
+    </div>
+  </section>
+
+  <!-- Testimonials -->
+  <section class="section-pad section-soft">
+    <div class="container">
+      <div class="section-head">
+        <div>
+          <h2 class="fw-bold mb-1">Patient Reviews</h2>
+          <p class="text-muted mb-0">Clean testimonial layout (good for hospital websites).</p>
+        </div>
+      </div>
+
+      <div class="row g-3 mt-2">
+        <div class="col-lg-4">
+          <div class="quote-card">
+            <div class="quote-star">★★★★★</div>
+            <p class="mb-3">“Fast appointment and very friendly service. The UI looks premium.”</p>
+            <div class="d-flex align-items-center gap-2">
+              <div class="quote-avatar"></div>
+              <div>
+                <div class="fw-bold">Ayesha</div>
+                <small class="text-muted">Medicine Dept.</small>
+              </div>
+            </div>
+          </div>
+        </div>
+        <div class="col-lg-4">
+          <div class="quote-card">
+            <div class="quote-star">★★★★★</div>
+            <p class="mb-3">“Doctor cards and services section are super clear and modern.”</p>
+            <div class="d-flex align-items-center gap-2">
+              <div class="quote-avatar"></div>
+              <div>
+                <div class="fw-bold">Rafi</div>
+                <small class="text-muted">Cardiology</small>
+              </div>
+            </div>
+          </div>
+        </div>
+        <div class="col-lg-4">
+          <div class="quote-card">
+            <div class="quote-star">★★★★★</div>
+            <p class="mb-3">“Very colorful and easy to modify. Works great on mobile.”</p>
+            <div class="d-flex align-items-center gap-2">
+              <div class="quote-avatar"></div>
+              <div>
+                <div class="fw-bold">Nusrat</div>
+                <small class="text-muted">ENT</small>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+
+    </div>
+  </section>
+
+  <!-- FAQ -->
+  <section id="faq" class="section-pad">
+    <div class="container">
+      <div class="section-head">
+        <div>
+          <h2 class="fw-bold mb-1">FAQ</h2>
+          <p class="text-muted mb-0">Accordion UI for quick answers.</p>
+        </div>
+      </div>
+
+      <div class="accordion mt-3" id="faqAcc">
+        <div class="accordion-item">
+          <h2 class="accordion-header">
+            <button class="accordion-button" type="button" data-bs-toggle="collapse" data-bs-target="#q1">
+              How to book an appointment?
+            </button>
+          </h2>
+          <div id="q1" class="accordion-collapse collapse show" data-bs-parent="#faqAcc">
+            <div class="accordion-body">
+              Use “Book Appointment” button and submit details. Later you can connect it to PHP.
+            </div>
+          </div>
+        </div>
+        <div class="accordion-item">
+          <h2 class="accordion-header">
+            <button class="accordion-button collapsed" type="button" data-bs-toggle="collapse" data-bs-target="#q2">
+              Can I change colors easily?
+            </button>
+          </h2>
+          <div id="q2" class="accordion-collapse collapse" data-bs-parent="#faqAcc">
+            <div class="accordion-body">
+              Yes. Open <b>style.css</b> and change the CSS variables in <code>:root</code>.
+            </div>
+          </div>
+        </div>
+      </div>
+
+    </div>
+  </section>
+
+  <!-- Footer -->
+  <footer class="footer">
+    <div class="container">
+      <div class="row g-4">
+        <div class="col-lg-4">
+          <div class="d-flex align-items-center gap-2 mb-2">
+            <span class="brand-badge">H</span>
+            <span class="fw-bold">KYAMCH Hospital</span>
+          </div>
+          <p class="text-muted mb-0">
+            A reusable hospital UI template. Replace content, colors, and images as needed.
+          </p>
+        </div>
+        <div class="col-lg-2 col-6">
+          <div class="fw-bold mb-2">Links</div>
+          <div class="footer-links">
+            <a href="#home">Home</a>
+            <a href="#services">Services</a>
+            <a href="#doctors">Doctors</a>
+            <a href="#appointment">Appointment</a>
+          </div>
+        </div>
+        <div class="col-lg-3 col-6">
+          <div class="fw-bold mb-2">Support</div>
+          <div class="footer-links">
+            <a href="#">Privacy</a>
+            <a href="#">Terms</a>
+            <a href="#">Contact</a>
+            <a href="#">Help</a>
+          </div>
+        </div>
+        <div class="col-lg-3">
+          <div class="fw-bold mb-2">Newsletter</div>
+          <div class="d-flex gap-2">
+            <input class="form-control" placeholder="Email address" />
+            <button class="btn btn-primary btn-pill">Join</button>
+          </div>
+        </div>
+      </div>
+
+      <hr class="my-4" />
+      <div class="d-flex flex-wrap justify-content-between gap-2 small text-muted">
+        <span>© <span id="y"></span> KYAMCH Hospital. All rights reserved.</span>
+        <span>Designed for Software Engineering Lab</span>
+      </div>
+    </div>
+  </footer>
+
+  <script>
+    document.getElementById('y').textContent = new Date().getFullYear();
+  </script>
+  <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/js/bootstrap.bundle.min.js"></script>
+</body>
+</html>
